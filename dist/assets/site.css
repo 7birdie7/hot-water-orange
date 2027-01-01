@@ -91,3 +91,11 @@ footer:before{content:"";position:absolute;inset:0;background:linear-gradient(11
 .page-hero.home-hero .hero-copy>p:not(.eyebrow){font-size:clamp(1.02rem,1.6vw,1.2rem)}
 @media(min-width:901px){.page-hero.home-hero{min-height:clamp(680px,60vw,820px)}}
 @media(max-width:900px){.page-hero.home-hero{align-items:end}.page-hero.home-hero .hero-copy{padding-bottom:4.5rem}}
+
+/* Let the foreground below the desktop copy show through, like the right side. */
+@media(min-width:901px){
+  .page-hero.home-hero .hero-shade{
+    -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 66%,rgba(0,0,0,.58) 79%,rgba(0,0,0,.14) 96%);
+    mask-image:linear-gradient(to bottom,#000 0%,#000 66%,rgba(0,0,0,.58) 79%,rgba(0,0,0,.14) 96%);
+  }
+}
