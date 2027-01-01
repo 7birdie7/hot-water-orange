@@ -99,3 +99,29 @@ footer:before{content:"";position:absolute;inset:0;background:linear-gradient(11
     mask-image:linear-gradient(to bottom,#000 0%,#000 66%,rgba(0,0,0,.58) 79%,rgba(0,0,0,.14) 96%);
   }
 }
+
+/* Carry the homepage's brighter photographic treatment across all inner-page heroes.
+   Keep each page's original image, position, copy, and links. */
+.page-hero:not(.home-hero){background-image:none;background-blend-mode:normal;align-items:start}
+.page-hero:not(.home-hero):before{inset:0;background-image:var(--hero);background-size:cover;background-position:inherit;background-repeat:no-repeat;filter:brightness(1.22) contrast(1.08);opacity:1;z-index:-1}
+.page-hero:not(.home-hero) .hero-shade{z-index:0;background:linear-gradient(90deg,rgba(7,25,36,.92) 0%,rgba(10,34,46,.73) 43%,rgba(15,46,57,.23) 78%,rgba(20,50,59,.12) 100%)}
+.page-hero:not(.home-hero) .hero-copy{padding:clamp(3rem,5.5vw,5.25rem) clamp(1.1rem,4.5vw,5rem);width:min(740px,92%)}
+.page-hero:not(.home-hero) .hero-copy h1{font-size:clamp(2.35rem,5vw,4rem)}
+.page-hero:not(.home-hero) .hero-copy>p:not(.eyebrow){font-size:clamp(1.02rem,1.6vw,1.2rem)}
+.page-hero:not(.home-hero) .hero-copy p{text-shadow:0 2px 8px rgba(0,0,0,.55)}
+@media(min-width:901px){
+  .page-hero:not(.home-hero){min-height:clamp(640px,55vw,780px)}
+  .page-hero:not(.home-hero) .hero-shade{
+    -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 72%,rgba(0,0,0,.58) 83%,rgba(0,0,0,.14) 98%);
+    mask-image:linear-gradient(to bottom,#000 0%,#000 72%,rgba(0,0,0,.58) 83%,rgba(0,0,0,.14) 98%);
+  }
+}
+@media(max-width:900px){
+  .page-hero:not(.home-hero){align-items:end}
+  .page-hero:not(.home-hero) .hero-shade{background:linear-gradient(0deg,rgba(7,25,36,.93),rgba(10,34,46,.72) 55%,rgba(15,46,57,.23) 100%)}
+  .page-hero:not(.home-hero) .hero-copy{padding-bottom:4.5rem}
+}
+/* Legal pages use a plain header, so soften its blue-grey colour rather than adding a photograph. */
+.simple-hero{background:linear-gradient(110deg,#315668,#416a7b);padding:clamp(3rem,5.5vw,5.25rem) clamp(1.1rem,4.5vw,5rem)}
+.simple-hero h1{font-size:clamp(2.35rem,5vw,4rem)}
+.simple-hero .eyebrow{color:#ffdfad}
