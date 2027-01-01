@@ -76,3 +76,10 @@ footer:before{content:"";position:absolute;inset:0;background:linear-gradient(11
 .card:hover:after{background:rgba(184,115,30,.08)}
 .article-no{color:rgba(184,115,30,.76)}
 .footer-grid h2{color:#dda45f}
+
+/* Homepage only: gently lift the twilight photo without compromising the white text. */
+.page-hero.home-hero{background-image:none;background-blend-mode:normal}
+.page-hero.home-hero:before{inset:0;background:var(--hero) center/cover no-repeat;filter:brightness(1.22) contrast(1.08);opacity:1;z-index:-1}
+.page-hero.home-hero .hero-shade{z-index:0;background:linear-gradient(90deg,rgba(7,25,36,.92) 0%,rgba(10,34,46,.73) 43%,rgba(15,46,57,.23) 78%,rgba(20,50,59,.12) 100%)}
+.page-hero.home-hero .hero-copy p{text-shadow:0 2px 8px rgba(0,0,0,.55)}
+@media(max-width:900px){.page-hero.home-hero .hero-shade{background:linear-gradient(0deg,rgba(7,25,36,.93),rgba(10,34,46,.72) 55%,rgba(15,46,57,.23) 100%)}}
