@@ -125,3 +125,18 @@ footer:before{content:"";position:absolute;inset:0;background:linear-gradient(11
 .simple-hero{background:linear-gradient(110deg,#315668,#416a7b);padding:clamp(3rem,5.5vw,5.25rem) clamp(1.1rem,4.5vw,5rem)}
 .simple-hero h1{font-size:clamp(2.35rem,5vw,4rem)}
 .simple-hero .eyebrow{color:#ffdfad}
+
+/* About only: lift the naturally dark twilight photograph and reveal the foreground. */
+main:has(> .about-depth) > .page-hero:not(.home-hero):before{filter:brightness(1.55) contrast(1.02) saturate(1.08)}
+main:has(> .about-depth) > .page-hero:not(.home-hero) .hero-copy h1{font-size:clamp(2.15rem,4.3vw,3.5rem)}
+main:has(> .about-depth) > .page-hero:not(.home-hero) .hero-copy h1,main:has(> .about-depth) > .page-hero:not(.home-hero) .hero-copy p{text-shadow:0 2px 12px rgba(0,0,0,.65)}
+@media(min-width:901px){
+  main:has(> .about-depth) > .page-hero:not(.home-hero) .hero-shade{
+    background:linear-gradient(90deg,rgba(7,25,36,.76) 0%,rgba(10,34,46,.55) 32%,rgba(15,46,57,.13) 65%,rgba(20,50,59,.03) 100%);
+    -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 43%,rgba(0,0,0,.55) 60%,rgba(0,0,0,.08) 88%,transparent 100%);
+    mask-image:linear-gradient(to bottom,#000 0%,#000 43%,rgba(0,0,0,.55) 60%,rgba(0,0,0,.08) 88%,transparent 100%);
+  }
+}
+@media(max-width:900px){
+  main:has(> .about-depth) > .page-hero:not(.home-hero) .hero-shade{background:linear-gradient(0deg,rgba(7,25,36,.87),rgba(10,34,46,.62) 43%,rgba(15,46,57,.09) 84%,transparent 100%)}
+}
