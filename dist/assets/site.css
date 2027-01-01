@@ -83,3 +83,11 @@ footer:before{content:"";position:absolute;inset:0;background:linear-gradient(11
 .page-hero.home-hero .hero-shade{z-index:0;background:linear-gradient(90deg,rgba(7,25,36,.92) 0%,rgba(10,34,46,.73) 43%,rgba(15,46,57,.23) 78%,rgba(20,50,59,.12) 100%)}
 .page-hero.home-hero .hero-copy p{text-shadow:0 2px 8px rgba(0,0,0,.55)}
 @media(max-width:900px){.page-hero.home-hero .hero-shade{background:linear-gradient(0deg,rgba(7,25,36,.93),rgba(10,34,46,.72) 55%,rgba(15,46,57,.23) 100%)}}
+
+/* Homepage copy: slightly smaller type, higher and closer to the left edge. */
+.page-hero.home-hero{align-items:start}
+.page-hero.home-hero .hero-copy{padding:clamp(3rem,5.5vw,5.25rem) clamp(1.1rem,4.5vw,5rem);width:min(740px,92%)}
+.page-hero.home-hero .hero-copy h1{font-size:clamp(2.35rem,5.4vw,4.5rem)}
+.page-hero.home-hero .hero-copy>p:not(.eyebrow){font-size:clamp(1.02rem,1.6vw,1.2rem)}
+@media(min-width:901px){.page-hero.home-hero{min-height:clamp(680px,60vw,820px)}}
+@media(max-width:900px){.page-hero.home-hero{align-items:end}.page-hero.home-hero .hero-copy{padding-bottom:4.5rem}}
